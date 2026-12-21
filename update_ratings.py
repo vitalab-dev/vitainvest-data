@@ -2,14 +2,16 @@ import datetime
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
-URLS = [
-    "https://smart-lab.ru/q/bonds/",
-    "https://smart-lab.ru/q/ofz/",
-]
+BASE_BONDS_URL = "https://smart-lab.ru/q/bonds/"
+PAGE_URL_TEMPLATE = "https://smart-lab.ru/q/bonds/order_by_val_to_day/desc/page{page}/"
+MAX_PAGES = 15
+REQUEST_DELAY_SEC = 1.5
 OUT_PATH = Path("ratings.json")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; VitaInvestRatingsBot/1.0)",
@@ -76,10 +78,20 @@ def fetch_html(url: str) -> str:
         return resp.read().decode("utf-8", errors="ignore")
 
 
-def extract_ratings(html: str) -> dict[str, dict[str, str]]:
+def parse_ratings(html: str) -> dict[str, dict[str, str]]:
     parser = SmartLabTableParser()
     parser.feed(html)
     found: dict[str, dict[str, str]] = {}
+
+    rating_col: int | None = None
+    for cells, _ in parser.rows:
+        lowered = [c.lower() for c in cells]
+        if any("рейтинг" in c for c in lowered):
+            for idx, c in enumerate(lowered):
+                if "рейтинг" in c:
+                    rating_col = idx
+                    break
+            break
 
     for cells, hrefs in parser.rows:
         secid = None
@@ -91,44 +103,75 @@ def extract_ratings(html: str) -> dict[str, dict[str, str]]:
         if not secid:
             continue
 
-        for cell in cells:
-            norm = normalize_rating(cell)
+        raw_rating = None
+        norm = None
+        if rating_col is not None and rating_col < len(cells):
+            candidate = cells[rating_col].strip()
+            norm = normalize_rating(candidate)
             if norm:
-                found[secid] = {"rating": norm, "raw": cell.strip()}
-                break
+                raw_rating = candidate
+
+        if not norm:
+            for cell in cells:
+                candidate = cell.strip()
+                norm = normalize_rating(candidate)
+                if norm:
+                    raw_rating = candidate
+                    break
+
+        if norm and raw_rating:
+            found[secid] = {"rating": norm, "raw": raw_rating}
+
     return found
 
 
 def main() -> int:
-    merged: dict[str, dict[str, str]] = {}
-    for url in URLS:
+    all_ratings: dict[str, dict[str, str]] = {}
+
+    for page in range(1, MAX_PAGES + 1):
+        url = BASE_BONDS_URL if page == 1 else PAGE_URL_TEMPLATE.format(page=page)
         try:
             html = fetch_html(url)
-            part = extract_ratings(html)
-            print(f"{url}: parsed {len(part)} ratings")
-            merged.update(part)
+        except urllib.error.HTTPError as exc:
+            print(f"HTTP {exc.code} on {url}", file=sys.stderr)
+            if page == 1:
+                break
+            break
         except Exception as exc:
-            print(f"WARN: failed to fetch {url}: {exc}", file=sys.stderr)
+            print(f"Error fetching {url}: {exc}", file=sys.stderr)
+            if page == 1:
+                break
+            continue
 
-    if len(merged) < 30:
+        page_ratings = parse_ratings(html)
+        added = 0
+        for secid, info in page_ratings.items():
+            if secid not in all_ratings:
+                all_ratings[secid] = info
+                added += 1
+
+        print(f"Page {page}: parsed {len(page_ratings)}, new {added}, total {len(all_ratings)}")
+        if page > 1 and added == 0:
+            break
+
+        if page < MAX_PAGES:
+            time.sleep(REQUEST_DELAY_SEC)
+
+    if len(all_ratings) < 30:
         print(
-            f"ERROR: too few ratings parsed ({len(merged)}). Keeping previous ratings.json.",
+            f"Refusing to overwrite {OUT_PATH}: only {len(all_ratings)} ratings parsed.",
             file=sys.stderr,
         )
         return 1
 
     payload = {
-        "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime(
-            "%Y-%m-%dT%H:%M:%SZ"
-        ),
+        "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "smart-lab.ru",
-        "count": len(merged),
-        "ratings": dict(sorted(merged.items())),
+        "count": len(all_ratings),
+        "ratings": dict(sorted(all_ratings.items())),
     }
-    OUT_PATH.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    print(f"Saved {len(merged)} ratings to {OUT_PATH}")
+    OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Wrote {OUT_PATH} with {len(all_ratings)} ratings.")
     return 0
 
 
