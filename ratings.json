@@ -1,39 +1,2535 @@
 {
-  "updated_at": "2026-12-21T19:18:15Z",
+  "updated_at": "2026-12-21T19:42:32Z",
   "source": "smart-lab.ru",
-  "count": 98,
+  "count": 1434,
   "ratings": {
+    "RU000A0JR4U9": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0JRJB8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0JRJL7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0JS4J1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0JS4K9": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0JS4L7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0JS4Z7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JSGV0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JSQ58": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JT403": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JT6B2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JTB96": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0JTFB2": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0JTU85": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JTZF1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JUAH8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JUKX4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JUT85": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A0JV4R9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JVB19": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JVB27": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JVD66": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A0JVKH5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JVM32": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A0JVP39": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0JVRL2": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A0JVVL4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A0JVY04": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JW126": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0JWHU2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JWLU4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JWM15": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A0JWRV9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JWU23": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0JWU31": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0JX090": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JX199": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0JX1C5": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0JX1S1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JX2B5": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0JX2R1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JX5W4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0JXJK7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXMP0": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0JXN05": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXN21": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0JXPG2": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0JXPN8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXQ44": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXQK2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXR84": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXRD5": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0JXSS1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A0JXT58": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0JXTY7": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A0JXVB1": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0JXXD3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXXE1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXZB2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0JXZC0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A0ZYBA9": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0ZYCP5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYEB1": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A0ZYF20": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYF38": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYFM5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYFN3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYG52": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYGF7": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0ZYGG5": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0ZYJ91": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYJH7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYJJ3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYJR6": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A0ZYLG5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYLU6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYM54": {
+      "rating": "A-",
+      "raw": "A-"
+    },
     "RU000A0ZYNY4": {
       "rating": "AA-",
       "raw": "AA-"
+    },
+    "RU000A0ZYQU5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYQY7": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0ZYR91": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0ZYT40": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYU05": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYU21": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0ZYVU5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZYWB3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A0ZYWU3": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0ZYYE3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZ1N0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZ4P9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZ5H3": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0ZZ5J9": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0ZZ7C0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZ984": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0ZZ9R4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZDB0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZTK7": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A0ZZV11": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A0ZZVQ0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A0ZZZ17": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A0ZZZZ2": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A1001T8": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A1003A4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A1004W6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1005L6": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A1007H0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A1007Z2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A100881": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1008D7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1008J4": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A1008P1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1008Q9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1008Y3": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A1009L8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1009Z8": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A100DZ5": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A100ET6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A100EV2": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A100FE5": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A100KY3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A100MZ6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A100N12": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A100Q50": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A100QA0": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A100VG7": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A100VX2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A100W60": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A100YQ0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101012": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A1013U1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A101590": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101780": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A1017J5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1018M7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101CL5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101CQ4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A101FG8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101FH6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101GD3": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A101LS1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101M04": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101MB5": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A101NH0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101Q26": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A101QL5": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A101QN1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101SC0": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A101SD8": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A101SF3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101T56": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A101T64": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A101TB0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A101UE2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A101UU8": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A101UW4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A101XN7": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A101Z74": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A101ZH4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A1022E6": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A1023K1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A102556": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A1028T1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102952": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A102986": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A102BK7": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A102DB2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A102E52": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A102EE4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102EF1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102FS1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A102FT9": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A102GJ8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A102HU3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A102K39": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A102LF6": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A102LU5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A102QP4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102R40": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102RA4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102SV8": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A102SX4": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A102TH5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102VD0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A102W50": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1031S7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1031T5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1031U3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1032C9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1032L0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103372": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A103596": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1035H1": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A1036S6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103976": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103AP6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103C53": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A103C95": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A103CP2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103DS4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103DY2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A103EN3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103FA7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103HE5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103LE7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103MW7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103P33": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A103PD0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A103PG3": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A103PH1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103Q99": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103RW6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103TS0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A103TW2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103TX0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103TY8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103TZ5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103U28": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103U36": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103U44": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103U51": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103VQ0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103XS2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103XT0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103XV6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103XW4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A103ZJ6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104081": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1041B2": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A1043G7": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A1043J1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A1043P8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1043Q6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1043R4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1043S2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1043T0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1043Z7": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A1044V4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104560": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104693": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A1047L8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1047M6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1047N4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1047P9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1049R1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104A96": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104AF5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104AH1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104B46": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A104CR6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104CS4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104CY2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104CZ9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DE2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DG7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DH5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DK9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DL7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DN3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DP8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104DQ6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104ES0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104FG2": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A104FK4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104FL2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104H08": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A104JQ3": {
       "rating": "CCC",
       "raw": "CCC"
     },
+    "RU000A104JX9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104JY7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104KE7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104KK4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104KL2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104KX7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104KY5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104KZ2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104SX0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104SY8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104UA4": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A104V75": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A104W17": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
     "RU000A104W33": {
       "rating": "AA-",
       "raw": "AA-"
+    },
+    "RU000A104WF9": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A104XE0": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A104XR2": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A104Y15": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A104Y31": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104Z48": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104Z63": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A104Z71": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A105054": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A105179": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1053H4": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A1053P7": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A105492": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A1054X9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105559": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1055Y4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A1056S4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105CM4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A105DL4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A105DN0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105DR1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105GW4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A105KR6": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A105L27": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A105M59": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A105M67": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105M91": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A105NB4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A105NK5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105PH6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105PJ2": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A105RF6": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A105S87": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105SK4": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A105SP3": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A105SZ2": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A105TY3": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105VC5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A105VU7": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A105W81": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105WK6": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105WP5": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105WZ4": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A105X80": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105XE7": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105YB1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105YK2": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A105YV9": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A1061K1": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A1064G3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A1065A3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1065C9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1065Y3": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A106631": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A106672": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1068S9": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A106987": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A1069Y5": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A106AP9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106AT1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106AU9": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A106CB5": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A106DJ6": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A106DP3": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A106EM8": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A106EP1": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A106FN3": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A106FW4": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A106GB6": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A106GH3": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A106GY8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A106K27": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A106K35": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A106L18": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106M09": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106MV2": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A106MW0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A106P06": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A106PW3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A106Q47": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A106QL4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106R79": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A106SD7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106SE5": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A106T85": {
+      "rating": "CC",
+      "raw": "CC"
+    },
+    "RU000A106TQ7": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A106TR5": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A106TS3": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A106TV7": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A106UA9": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A106UL6": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A106UW3": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A106WZ2": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A106XR7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A106Y70": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A106Y88": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A106YH6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A106YL8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A106ZP6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107076": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A1070G0": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107209": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A107217": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A107464": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107480": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A1074S7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1076A0": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A107761": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A1078K5": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A107936": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107977": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107985": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107A93": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A107AS1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107D17": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107D25": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107DB1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107DC9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107DR7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107FG5": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A107FN1": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A107FZ5": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A107GG3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107GT6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107GU4": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107J45": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107KR2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A107KV4": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A107M32": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A107NJ3": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A107P47": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A107P62": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107P88": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107PU5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107PW1": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107Q04": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107Q12": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A107Q20": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A107Q95": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107QM0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A107RW7": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A107RZ0": {
       "rating": "CCC",
       "raw": "CCC"
     },
+    "RU000A107S77": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107SA1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A107SR5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107ST1": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A107SX3": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A107T76": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A107TD3": {
+      "rating": "B-",
+      "raw": "B-"
+    },
+    "RU000A107TH4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107U65": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107UA7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107UB5": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A107UR1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107UU5": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A107VZ2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A107W06": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A107W48": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A107W97": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A107WD7": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A107WF2": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A107XD5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1080T2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1080W6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108124": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1082G5": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A1082K7": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A1082M3": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A1082W2": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A1082X0": {
+      "rating": "A-",
+      "raw": "A-"
+    },
     "RU000A1082Y8": {
       "rating": "A",
       "raw": "A"
+    },
+    "RU000A108314": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A1083V2": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A1083X8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A108405": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A108413": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108421": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1084B2": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A1084E6": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A1084F3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A1084N7": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A1085A1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A1086N2": {
+      "rating": "CC",
+      "raw": "CC"
+    },
+    "RU000A1087A7": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A1088K4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1088L2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1089A3": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A1089G0": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A1089L0": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A1089U1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1089X5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108AJ8": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A108AK6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A108AL4": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A108B83": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A108BB3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A108BQ1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A108BX7": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A108C09": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108C17": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A108C33": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A108C41": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A108C58": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A108C74": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A108CC9": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A108CE5": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A108CG0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A108D81": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A108DG8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108DP9": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A108E64": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108E80": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A108FE8": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A108FG3": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A108FS8": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A108GM9": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A108JC4": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A108JD2": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A108K25": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108KK5": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A108KU4": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A108KV2": {
+      "rating": "B-",
+      "raw": "B-"
+    },
+    "RU000A108L65": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A108LG1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108Q60": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108Q78": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A108QH8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108QJ4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108RK0": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A108TC3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108TD1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A108TE9": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A108U49": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A108U80": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108U98": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108UR9": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A108WH6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108WV7": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A108Y60": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A108YZ4": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A108Z02": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108Z10": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A108ZU2": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A1090A1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A1092S9": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A1093H0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1093J6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1093K4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1094U1": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A1095N3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A1097A6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1097R0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1097T6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A1097X8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A109833": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109841": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109874": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A1098T4": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A1099P0": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A1099W6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A109A34": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109F05": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A109JJ7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109JK5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109K81": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A109KC0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109KG1": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A109LG9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109LL9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109NA8": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A109NC4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109NM3": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A109NR2": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A109PK2": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A109R50": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A109RF8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A109SM2": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A109TF4": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A109U06": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A109UE5": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A109VK0": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A109WZ6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A109X03": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A109X37": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A109YH0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A109YT5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10A125": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10A133": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10A141": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10A182": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10A1P9": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10A1U9": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10A3Q3": {
+      "rating": "D",
+      "raw": "D"
+    },
     "RU000A10A3Z4": {
       "rating": "AA-",
       "raw": "AA-"
     },
+    "RU000A10A4C1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10A505": {
+      "rating": "B-",
+      "raw": "B-"
+    },
+    "RU000A10A554": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10A6N3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10A6X2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10A7N1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10A7W2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10AA44": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10AAQ4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ADD6": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10ADH7": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10ADT2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AEA0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AEF9": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10AG30": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10AG48": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10AHA3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AHC9": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10AHU1": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10AMK2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AMY3": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10AN80": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AN98": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AND5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ANF0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ANT1": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10ANY1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10AQD8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10AQF3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AQZ1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10AS02": {
       "rating": "BBB-",
       "raw": "BBB-"
+    },
+    "RU000A10AS28": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10AS85": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ASA0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ASC6": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10ASE2": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10ASF9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10AST0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ASY0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ASZ7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AT01": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10AT27": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AT35": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AT92": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ATC4": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10ATR2": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10ATS0": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10ATW2": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10AUE8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AUG3": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10AUJ7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AV23": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10AV98": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AYF7": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10AYH3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AYQ4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AYU6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10AYZ5": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10AZ45": {
       "rating": "AAA",
@@ -43,41 +2539,289 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10AZ78": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10AZG2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10AZN8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10AZU3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10AZY5": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
     "RU000A10B024": {
       "rating": "A+",
       "raw": "A+"
+    },
+    "RU000A10B081": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10B0B0": {
+      "rating": "A-",
+      "raw": "A-"
     },
     "RU000A10B0E4": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10B0J3": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10B0R6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10B0T2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B0U0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10B0Z9": {
+      "rating": "A",
+      "raw": "A"
+    },
     "RU000A10B115": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10B1M5": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10B1N3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B1Q6": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10B1S2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B1T0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B1X2": {
+      "rating": "A+",
+      "raw": "A+"
     },
     "RU000A10B214": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10B255": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10B2D2": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10B2F7": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10B2M3": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10B2P6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10B2T8": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10B2U6": {
+      "rating": "B+",
+      "raw": "B+"
+    },
     "RU000A10B313": {
       "rating": "A-",
       "raw": "A-"
+    },
+    "RU000A10B354": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10B3B4": {
+      "rating": "BBB+",
+      "raw": "BBB+"
     },
     "RU000A10B3Q2": {
       "rating": "A-",
       "raw": "A-"
     },
+    "RU000A10B3S8": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10B461": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
     "RU000A10B495": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10B4A4": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10B4L1": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10B4M9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B5A1": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10B5E3": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10B5M6": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10B5S3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10B5T1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B5U9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B6W3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10B6Y9": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10B6Z6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10B735": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10B750": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10B7B5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B7D1": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10B7H2": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10B7S9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10B7W1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10B867": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B8C1": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10B8E7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10B8M0": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10B8R9": {
+      "rating": "A+",
+      "raw": "A+"
     },
     "RU000A10B933": {
       "rating": "A+",
       "raw": "A+"
     },
+    "RU000A10B9Q9": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
     "RU000A10BAP4": {
       "rating": "BBB+",
       "raw": "BBB+"
+    },
+    "RU000A10BB75": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10BB83": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10BBC0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10BBE6": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10BBG1": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10BBQ0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BF63": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10BFF4": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10BFG2": {
       "rating": "AAA",
@@ -87,9 +2831,65 @@
       "rating": "BBB-",
       "raw": "BBB-"
     },
+    "RU000A10BFK4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10BFP3": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10BFX7": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A10BG13": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BG62": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10BG88": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BGB1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BGC9": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
     "RU000A10BGF2": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10BGR7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BGY3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BHX3": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10BJ51": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BJL4": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10BJX9": {
+      "rating": "A",
+      "raw": "A"
     },
     "RU000A10BK17": {
       "rating": "AAA",
@@ -99,6 +2899,62 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10BLP1": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10BM56": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10BM98": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BNF8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BNK8": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10BNM4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10BNQ5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BNR3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BP46": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10BP79": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BP87": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10BPB2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BPC0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10BPD8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
     "RU000A10BPF3": {
       "rating": "BBB-",
       "raw": "BBB-"
@@ -107,25 +2963,133 @@
       "rating": "BBB-",
       "raw": "BBB-"
     },
+    "RU000A10BPQ0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10BPZ1": {
       "rating": "A+",
       "raw": "A+"
+    },
+    "RU000A10BQ03": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10BQ37": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BQ60": {
+      "rating": "BBB+",
+      "raw": "BBB+"
     },
     "RU000A10BQB0": {
       "rating": "AA-",
       "raw": "AA-"
     },
+    "RU000A10BQC8": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10BQG9": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10BQH7": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10BQK1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BQM7": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10BQR6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BR02": {
+      "rating": "B+",
+      "raw": "B+"
+    },
     "RU000A10BS76": {
       "rating": "BBB+",
       "raw": "BBB+"
+    },
+    "RU000A10BSL5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BT34": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10BTA6": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10BTQ2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10BTT6": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
     "RU000A10BU31": {
       "rating": "A",
       "raw": "A"
+    },
+    "RU000A10BUK3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BUM9": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10BUN7": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10BV89": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10BVF1": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10BVN5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10BVW6": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10BVZ9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BW05": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BW39": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10BW62": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BW88": {
+      "rating": "BBB-",
+      "raw": "BBB-"
     },
     "RU000A10BW96": {
       "rating": "CCC",
@@ -135,21 +3099,125 @@
       "rating": "AA",
       "raw": "AA"
     },
+    "RU000A10BWP8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BXN1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BXW2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BY45": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10BY52": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
     "RU000A10BY94": {
       "rating": "A+",
       "raw": "A+"
+    },
+    "RU000A10BYA6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10BYB4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10BYC2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10BYR0": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10BYZ3": {
+      "rating": "A",
+      "raw": "A"
     },
     "RU000A10BZH8": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10BZJ4": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10BZT3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10C2E9": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10C2J8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10C2L4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10C2N0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10C3B3": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10C3F4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10C3N8": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10C5B8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
     "RU000A10C5L7": {
       "rating": "A+",
       "raw": "A+"
     },
+    "RU000A10C5P8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10C5T0": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10C5Y0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10C5Z7": {
+      "rating": "D",
+      "raw": "D"
+    },
     "RU000A10C618": {
       "rating": "AA+",
       "raw": "AA+"
+    },
+    "RU000A10C634": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10C667": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10C6F7": {
       "rating": "AA-",
@@ -159,6 +3227,58 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10C6M3": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10C6P6": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10C6Q4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10C6U6": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10C6W2": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10C6Z5": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10C741": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10C758": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10C7C2": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10C7E8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10C840": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10C857": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10C8B2": {
+      "rating": "BB",
+      "raw": "BB"
+    },
     "RU000A10C8C0": {
       "rating": "AAA",
       "raw": "AAA"
@@ -166,6 +3286,14 @@
     "RU000A10C8F3": {
       "rating": "A-",
       "raw": "A-"
+    },
+    "RU000A10C8H9": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10C8M9": {
+      "rating": "B+",
+      "raw": "B+"
     },
     "RU000A10C8S6": {
       "rating": "AAA",
@@ -175,53 +3303,737 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10C9Z9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CAQ0": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10CAU2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
     "RU000A10CB66": {
       "rating": "B",
       "raw": "B"
+    },
+    "RU000A10CBA2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CC08": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10CC24": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10CC32": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10CCB8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CCG7": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10CCL7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CCN3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10CDX0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10CDZ5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CF88": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CFH8": {
+      "rating": "D",
+      "raw": "D"
+    },
     "RU000A10CFK2": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10CH37": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CHR3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CHS1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CJ84": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CJ92": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10CKS5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CKY3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10CKZ0": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10CL07": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CL23": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CL49": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CL56": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CLD5": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10CLX3": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CM06": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10CM14": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10CM71": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CMD3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CMQ5": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10CMT9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CMV5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CN47": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10CP11": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10CP78": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CPB0": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CQ77": {
+      "rating": "A",
+      "raw": "A"
     },
     "RU000A10CQ85": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10CQE2": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10CQG7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CQH5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CQJ1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CQX2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CQZ7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CR92": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10CRB6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10CRG5": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CRJ9": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10CRP6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10CS83": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10CSA6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10CSQ2": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10CSR0": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10CT09": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CT33": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CT74": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10CTG1": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10CTJ5": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CTP2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CTR8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CTS6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CU30": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10CU48": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10CU89": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10CU97": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10CUF1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10CV39": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10CV47": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CW87": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10CWF7": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10CZ35": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10CZB9": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10CZC7": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10D1J9": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10D1U6": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10D2N9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10D2R0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10D2V2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D2W0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D2Y6": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
     "RU000A10D3C0": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10D3G1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10D3J5": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10D3P2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10D3R8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10D3S6": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10D3T4": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10D3U2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D3V0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D3W8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D3Y4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D3Z1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D491": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D4E4": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10D4M7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10D4S4": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10D4V8": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10D541": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10D5H4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10D616": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10D665": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10D6L4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10D9K0": {
+      "rating": "AA",
+      "raw": "AA"
     },
     "RU000A10DA74": {
       "rating": "BBB+",
       "raw": "BBB+"
     },
+    "RU000A10DAU0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DAZ9": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10DB16": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10DBA0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DBB8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DBF9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DBH5": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10DBM5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DBS2": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10DBV6": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10DCE0": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10DCF7": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10DCK7": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10DD30": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DD97": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10DDA6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DDG3": {
+      "rating": "B-",
+      "raw": "B-"
+    },
+    "RU000A10DDT6": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10DEE6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10DF38": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DFL8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DG52": {
+      "rating": "B-",
+      "raw": "B-"
+    },
+    "RU000A10DG78": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10DHT7": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10DHX9": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10DJ18": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10DJH8": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10DJM8": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10DJS5": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10DLC5": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10DLN2": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10DM21": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DMF6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DMN0": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10DMP5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DNX7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DP93": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10DPJ1": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
     "RU000A10DPS2": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10DPT0": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10DPW4": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10DQ19": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DQ68": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10DQ92": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10DQL5": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10DQM3": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10DRE8": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10DRV2": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10DRX8": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10DRZ3": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10DS66": {
+      "rating": "AA+",
+      "raw": "AA+"
     },
     "RU000A10DS74": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10DS82": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10DS90": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DSC0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DSD8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
     "RU000A10DSL1": {
       "rating": "AA",
       "raw": "AA"
+    },
+    "RU000A10DSU2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10DSX6": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10DTB0": {
+      "rating": "BBB+",
+      "raw": "BBB+"
     },
     "RU000A10DTF1": {
       "rating": "A+",
       "raw": "A+"
     },
+    "RU000A10DTG9": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10DTP0": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10DTQ8": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10DTS4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10DTU0": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10DTV8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DTW6": {
+      "rating": "B+",
+      "raw": "B+"
+    },
     "RU000A10DUQ6": {
       "rating": "A",
       "raw": "A"
     },
+    "RU000A10DX69": {
+      "rating": "C",
+      "raw": "C"
+    },
     "RU000A10DXE6": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10DY27": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10DY50": {
+      "rating": "B",
+      "raw": "B"
     },
     "RU000A10DYC8": {
       "rating": "AA+",
@@ -231,33 +4043,437 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10DYP0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10DYZ9": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10DZB7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10DZH4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10DZK8": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10DZU7": {
+      "rating": "A+",
+      "raw": "A+"
+    },
     "RU000A10DZW3": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10E1Z4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10E283": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10E291": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10E2B3": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10E2M0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10E3Z0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E4H6": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10E4U9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10E4X3": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10E4Y1": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10E5C4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10E5E0": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10E5S0": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10E5V4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E5Y8": {
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10E655": {
       "rating": "BBB+",
       "raw": "BBB+"
     },
+    "RU000A10E6D0": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10E6J7": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10E6S8": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10E6U4": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A10E6V2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10E739": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10E747": {
       "rating": "B",
       "raw": "B"
+    },
+    "RU000A10E754": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E762": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E770": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E788": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E7D8": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10E7G1": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10E7K3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10E7M9": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E7N7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E7P2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E7Q0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E7U2": {
+      "rating": "D",
+      "raw": "D"
+    },
+    "RU000A10E7Y4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10E846": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10E9M5": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10E9V6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10E9W4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10E9Z7": {
+      "rating": "BBB+",
+      "raw": "BBB+"
     },
     "RU000A10EA08": {
       "rating": "A-",
       "raw": "A-"
     },
+    "RU000A10EA16": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
     "RU000A10EA40": {
       "rating": "A+",
       "raw": "A+"
+    },
+    "RU000A10EAB8": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10EAC6": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10EAQ6": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10EAS2": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10EAT0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EB07": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10EBE0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EC22": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10EC48": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10EC63": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10ECA6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10ECH1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ECR0": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10ECY6": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10ED62": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10EDE6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EDV0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10EE87": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10EEE4": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10EES4": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10EEZ9": {
+      "rating": "A",
+      "raw": "A"
     },
     "RU000A10EF52": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10EF86": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EF94": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EFK8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EFP7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EFR3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EFW3": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10EFY9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EG44": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10EG77": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10EHA5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EHB3": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10EJ90": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EJC7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EJD5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EJE3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EJF0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EJG8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EJH6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10EJJ2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
     "RU000A10EJQ7": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10EJR5": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10EJZ8": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10EK06": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10EK30": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EK48": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EK71": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10EKX1": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10EKZ6": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10EL13": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10EL70": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ELA7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10ELC3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EMG2": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10EMJ6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10EML2": {
+      "rating": "AA",
+      "raw": "AA"
     },
     "RU000A10EMU3": {
       "rating": "AA-",
@@ -267,29 +4483,277 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10EN29": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10EN52": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10EN60": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EN78": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10EN94": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ENA3": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10ENB1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10ENP1": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10ENT3": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10EPP6": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10EPQ4": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10EPT8": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10EPU6": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10EPV4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10EQ34": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10EQ83": {
+      "rating": "CCC",
+      "raw": "CCC"
+    },
+    "RU000A10EQ91": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EQA6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EQB4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EQD0": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10EQV2": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10ER41": {
+      "rating": "BBB+",
+      "raw": "BBB+"
     },
     "RU000A10ER66": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10ERA4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10ERC0": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10ERD8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
     "RU000A10ERE6": {
       "rating": "A+",
       "raw": "A+"
+    },
+    "RU000A10ERS6": {
+      "rating": "B",
+      "raw": "B"
     },
     "RU000A10ES32": {
       "rating": "A+",
       "raw": "A+"
     },
+    "RU000A10ES99": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ESM7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ESN5": {
+      "rating": "B+",
+      "raw": "B+"
+    },
     "RU000A10EST2": {
       "rating": "BBB+",
       "raw": "BBB+"
     },
+    "RU000A10ET15": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ETE2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ETL7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10ETQ6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EV52": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10EV60": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10EV78": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVH1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10EVP4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVQ2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVR0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVS8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVT6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVU4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVV2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVW0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVX8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EVY6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EW51": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10EW85": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EW93": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EWA4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10EWL1": {
       "rating": "AA-",
       "raw": "AA-"
+    },
+    "RU000A10EX35": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10EXF1": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10EXG9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10EXJ3": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10EXS4": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10EXU0": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10EXW6": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10EXY2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10EY26": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10EYH5": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10EYJ1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10EYU8": {
+      "rating": "BBB+",
+      "raw": "BBB+"
     },
     "RU000A10EYV6": {
       "rating": "AA",
@@ -299,13 +4763,97 @@
       "rating": "A",
       "raw": "A"
     },
+    "RU000A10F0V4": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10F0W2": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10F0X0": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10F157": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10F397": {
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10F3M7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10F3P0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10F3Q8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10F3R6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
     "RU000A10F470": {
       "rating": "AA-",
       "raw": "AA-"
+    },
+    "RU000A10F4G7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F4Z7": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10F512": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10F595": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10F5F6": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10F6E7": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10F6F4": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10F6H0": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10F6J6": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10F6V1": {
+      "rating": "C",
+      "raw": "C"
+    },
+    "RU000A10F6Y5": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10F6Z2": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10F710": {
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10F7L0": {
       "rating": "AAA",
@@ -323,6 +4871,22 @@
       "rating": "AA-",
       "raw": "AA-"
     },
+    "RU000A10F827": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F835": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F843": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F850": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
     "RU000A10F892": {
       "rating": "AAA",
       "raw": "AAA"
@@ -331,17 +4895,145 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10F8G8": {
+      "rating": "B+",
+      "raw": "B+"
+    },
     "RU000A10F8P9": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10F8T1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F8W5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F8X3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F9B7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F9F8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10F9N2": {
+      "rating": "B+",
+      "raw": "B+"
     },
     "RU000A10FA72": {
       "rating": "A+",
       "raw": "A+"
     },
+    "RU000A10FAL4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10FAP5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FBB3": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10FBK4": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10FBR9": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FC88": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10FC96": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10FCV9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FD04": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FD46": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10FDD5": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FDV7": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10FEB7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEC5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FED3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEE1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEF8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEG6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEH4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEJ0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEK8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEL6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEM4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FEN2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10FEP7": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10FEX1": {
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10FG76": {
       "rating": "A+",
@@ -351,9 +5043,189 @@
       "rating": "A-",
       "raw": "A-"
     },
+    "RU000A10FGE6": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10FGH9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FGN7": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FGU2": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10FGX6": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FH42": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FH59": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FHK1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FHP0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FHT2": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FHY2": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10FJ08": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FJ16": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10FJ57": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10FJ65": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10FJD2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FJE0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FJJ9": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10FJR2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FJS0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10FKC2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FKD0": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FKU4": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FLH9": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10FLJ5": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10FM03": {
+      "rating": "B+",
+      "raw": "B+"
+    },
     "RU000A10FMQ8": {
       "rating": "BBB+",
       "raw": "BBB+"
+    },
+    "RU000A10FMR6": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FMY2": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10FN36": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10FN93": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FNL7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FNX2": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10FPC1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FPD9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPE7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPF4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPG2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPH0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPK4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPL2": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPM0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FPN8": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10FQ74": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FQB1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10FQH8": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10FQV9": {
       "rating": "AAA",
@@ -363,25 +5235,417 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10FRD5": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10FRG8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FRP9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FSE1": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10FSG6": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10FSV5": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10FTR1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10FU03": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FU11": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FU52": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FU60": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FU78": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FU86": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FUB3": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FV02": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10FV44": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FV77": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10FV85": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FVC9": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FVD7": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FVF2": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10FVL0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FW92": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
     "RU000A10FWA1": {
       "rating": "A-",
       "raw": "A-"
+    },
+    "RU000A10FWH6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FWP9": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10FWY1": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10FWZ8": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10FX18": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10FX42": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10FXE1": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10FXM4": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10FXT9": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10FXW3": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FYL4": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FYR1": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10FYW1": {
+      "rating": "AA-",
+      "raw": "AA-"
     },
     "RU000A10FZ16": {
       "rating": "AA-",
       "raw": "AA-"
     },
+    "RU000A10FZ24": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10FZ57": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10FZQ0": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FZR8": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10FZS6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10FZU2": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10G023": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10G031": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G072": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10G080": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10G0B5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10G0C3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10G0D1": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10G0E9": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10G0F6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10G0G4": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10G0Z4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G122": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10G1Q1": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10G1R9": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G1S7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10G1T5": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10G1X7": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10G270": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10G2M8": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10G2U1": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G2W7": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10G2Y3": {
+      "rating": "B+",
+      "raw": "B+"
+    },
+    "RU000A10G486": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10G5F5": {
+      "rating": "A+",
+      "raw": "A+"
+    },
+    "RU000A10G5G3": {
+      "rating": "BB",
+      "raw": "BB"
+    },
+    "RU000A10G5T6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G5U4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G6A4": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10G6B2": {
+      "rating": "B",
+      "raw": "B"
+    },
+    "RU000A10G6D8": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G6S6": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10G718": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G7P0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G7X4": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10G7Z9": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10G866": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G882": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G8A0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G924": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10G940": {
+      "rating": "AA-",
+      "raw": "AA-"
+    },
+    "RU000A10G9C4": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10GC20": {
+      "rating": "A+",
+      "raw": "A+"
     },
     "RU000A10GC53": {
       "rating": "AA-",
       "raw": "AA-"
     },
+    "RU000A10GCB9": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCC7": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCD5": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCE3": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCF0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCG8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCH6": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCJ2": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GCR5": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10GCT1": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10GDM4": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10GDN2": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10GDT9": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10GDV5": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10GDW3": {
       "rating": "AAA",
       "raw": "AAA"
+    },
+    "RU000A10GE69": {
+      "rating": "BBB-",
+      "raw": "BBB-"
     },
     "RU000A10GF50": {
       "rating": "AAA",
@@ -391,9 +5655,89 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10GFA4": {
+      "rating": "BBB",
+      "raw": "BBB"
+    },
+    "RU000A10GFH9": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10GFW8": {
+      "rating": "BBB+",
+      "raw": "BBB+"
+    },
+    "RU000A10GG00": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10GGY2": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10GH58": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10GH82": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10GHX2": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10GKF3": {
+      "rating": "A-",
+      "raw": "A-"
+    },
+    "RU000A10GKV0": {
+      "rating": "A-",
+      "raw": "A-"
+    },
     "RU000A10GLD6": {
       "rating": "AA",
       "raw": "AA"
+    },
+    "RU000A10GLJ3": {
+      "rating": "BB-",
+      "raw": "BB-"
+    },
+    "RU000A10GLK1": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10GLP0": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
+    "RU000A10GN84": {
+      "rating": "BBB-",
+      "raw": "BBB-"
+    },
+    "RU000A10GN92": {
+      "rating": "AA",
+      "raw": "AA"
+    },
+    "RU000A10GNA8": {
+      "rating": "A",
+      "raw": "A"
+    },
+    "RU000A10GNC4": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10GQH6": {
+      "rating": "BB+",
+      "raw": "BB+"
+    },
+    "RU000A10GQV7": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10GTC1": {
+      "rating": "A-",
+      "raw": "A-"
     }
   }
 }
