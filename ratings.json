@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T01:55:32Z",
+  "updated_at": "2026-12-23T01:54:58Z",
   "source": "smart-lab.ru",
-  "count": 1435,
+  "count": 1433,
   "ratings": {
     "RU000A0JR4U9": {
       "rating": "A+",
@@ -1959,10 +1959,6 @@
       "rating": "AAA",
       "raw": "AAA"
     },
-    "RU000A108DP9": {
-      "rating": "BB+",
-      "raw": "BB+"
-    },
     "RU000A108E64": {
       "rating": "AAA",
       "raw": "AAA"
@@ -2828,8 +2824,8 @@
       "raw": "AAA"
     },
     "RU000A10BFJ6": {
-      "rating": "BBB-",
-      "raw": "BBB-"
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10BFK4": {
       "rating": "A-",
@@ -2960,8 +2956,8 @@
       "raw": "BBB-"
     },
     "RU000A10BPN7": {
-      "rating": "BBB-",
-      "raw": "BBB-"
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10BPQ0": {
       "rating": "AAA",
@@ -4060,8 +4056,8 @@
       "raw": "BBB-"
     },
     "RU000A10DZK8": {
-      "rating": "BBB-",
-      "raw": "BBB-"
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10DZU7": {
       "rating": "A+",
@@ -4414,10 +4410,6 @@
     "RU000A10EJQ7": {
       "rating": "AAA",
       "raw": "AAA"
-    },
-    "RU000A10EJR5": {
-      "rating": "BB+",
-      "raw": "BB+"
     },
     "RU000A10EJZ8": {
       "rating": "A",
@@ -4864,8 +4856,8 @@
       "raw": "AAA"
     },
     "RU000A10F7V9": {
-      "rating": "BBB-",
-      "raw": "BBB-"
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10F801": {
       "rating": "AA-",
@@ -4942,10 +4934,6 @@
     "RU000A10FBB3": {
       "rating": "BBB",
       "raw": "BBB"
-    },
-    "RU000A10FBK4": {
-      "rating": "BB+",
-      "raw": "BB+"
     },
     "RU000A10FBR9": {
       "rating": "BB-",
@@ -5072,10 +5060,6 @@
       "raw": "AAA"
     },
     "RU000A10FHK1": {
-      "rating": "AAA",
-      "raw": "AAA"
-    },
-    "RU000A10FHP0": {
       "rating": "AAA",
       "raw": "AAA"
     },
@@ -5456,8 +5440,8 @@
       "raw": "AAA"
     },
     "RU000A10G122": {
-      "rating": "BBB-",
-      "raw": "BBB-"
+      "rating": "BB-",
+      "raw": "BB-"
     },
     "RU000A10G1Q1": {
       "rating": "BBB",
@@ -5531,6 +5515,10 @@
       "rating": "AAA",
       "raw": "AAA"
     },
+    "RU000A10G6E6": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10G6S6": {
       "rating": "BBB-",
       "raw": "BBB-"
@@ -5560,6 +5548,10 @@
       "raw": "AAA"
     },
     "RU000A10G8A0": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
+    "RU000A10G8B8": {
       "rating": "AAA",
       "raw": "AAA"
     },
@@ -5619,6 +5611,10 @@
       "rating": "AA+",
       "raw": "AA+"
     },
+    "RU000A10GCL8": {
+      "rating": "AA+",
+      "raw": "AA+"
+    },
     "RU000A10GCR5": {
       "rating": "A",
       "raw": "A"
@@ -5626,6 +5622,10 @@
     "RU000A10GCT1": {
       "rating": "A",
       "raw": "A"
+    },
+    "RU000A10GDD3": {
+      "rating": "AAA",
+      "raw": "AAA"
     },
     "RU000A10GDM4": {
       "rating": "BBB-",
@@ -5639,10 +5639,6 @@
       "rating": "AA",
       "raw": "AA"
     },
-    "RU000A10GDV5": {
-      "rating": "AAA",
-      "raw": "AAA"
-    },
     "RU000A10GDW3": {
       "rating": "AAA",
       "raw": "AAA"
@@ -5650,10 +5646,6 @@
     "RU000A10GE69": {
       "rating": "BBB-",
       "raw": "BBB-"
-    },
-    "RU000A10GF50": {
-      "rating": "AAA",
-      "raw": "AAA"
     },
     "RU000A10GF68": {
       "rating": "AAA",
@@ -5691,6 +5683,10 @@
       "rating": "BB-",
       "raw": "BB-"
     },
+    "RU000A10GJ49": {
+      "rating": "AAA",
+      "raw": "AAA"
+    },
     "RU000A10GKF3": {
       "rating": "A-",
       "raw": "A-"
@@ -5710,10 +5706,6 @@
     "RU000A10GLK1": {
       "rating": "A",
       "raw": "A"
-    },
-    "RU000A10GLP0": {
-      "rating": "AA+",
-      "raw": "AA+"
     },
     "RU000A10GN84": {
       "rating": "BBB-",
