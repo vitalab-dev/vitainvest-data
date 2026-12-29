@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T01:59:29Z",
+  "updated_at": "2026-12-29T03:04:35Z",
   "source": "smart-lab.ru",
-  "count": 1428,
+  "count": 1427,
   "ratings": {
     "RU000A0JR4U9": {
       "rating": "A+",
@@ -955,10 +955,6 @@
       "rating": "AAA",
       "raw": "AAA"
     },
-    "RU000A1047P9": {
-      "rating": "AAA",
-      "raw": "AAA"
-    },
     "RU000A1049R1": {
       "rating": "AAA",
       "raw": "AAA"
@@ -1908,8 +1904,8 @@
       "raw": "AA"
     },
     "RU000A108C58": {
-      "rating": "A",
-      "raw": "A"
+      "rating": "A-",
+      "raw": "A-"
     },
     "RU000A108C74": {
       "rating": "AA-",
@@ -2072,8 +2068,8 @@
       "raw": "BBB"
     },
     "RU000A1092S9": {
-      "rating": "A",
-      "raw": "A"
+      "rating": "A-",
+      "raw": "A-"
     },
     "RU000A1093H0": {
       "rating": "AAA",
