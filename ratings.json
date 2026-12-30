@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T03:04:35Z",
+  "updated_at": "2026-12-30T01:54:36Z",
   "source": "smart-lab.ru",
-  "count": 1427,
+  "count": 1426,
   "ratings": {
     "RU000A0JR4U9": {
       "rating": "A+",
@@ -1598,10 +1598,6 @@
     "RU000A107J45": {
       "rating": "AAA",
       "raw": "AAA"
-    },
-    "RU000A107KR2": {
-      "rating": "BB-",
-      "raw": "BB-"
     },
     "RU000A107KV4": {
       "rating": "C",
